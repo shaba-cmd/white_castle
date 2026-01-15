@@ -1,0 +1,19 @@
+<svg viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20.000000" height="20.000000" fill="none" customFrame="#000000">
+	<mask id="mask_4" width="20.000000" height="20.000000" x="0.000000" y="0.000000" maskUnits="userSpaceOnUse">
+		<g filter="url(#pixso_custom_mask_type_alpha)">
+			<rect id="icons8-одноклассники-48 1" width="20.000000" height="20.000000" x="0.000000" y="0.000000" fill="url(#pattern_4)" />
+		</g>
+	</mask>
+	<defs>
+		<image id="image_4" width="48.000000" height="48.000000" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAABHNCSVQICAgIfAhkiAAAApZJREFUaIHtmE1rU0EUhp82NxMrikI3SqF+gO5qwI10r424cakLQRTUjf4J/QOu3BW1QluKsQHBrRvpQkH8AqELXUhJlG61Ekh1MXObkzTJPdM7UcR54EBn5tzznpnezJ05EIlEIpHI/0QJKgksF6FhYNPAr5y2WYRGAk9KMDPU3A08CpBwls3ZddJR0DoaeABc2sHEfSkXYLIFtWARS1DpWqUFA1NAEiB8YuCEgUWpUYIzAWI7BaiJ4PPBAnchJ5FANVjgInwVE5hSPHIIuAM8dXbb9WXplFOdIjTyZS0w0EoDk/3aXAV+Yn2lbQBXMp5NxEK18ua9hXw3M1zPYYW7k0+tBVQCaenxCPqBdrKrwA1nq6L/XSAtPcqgR0WS34EJMTbh+tLxwzm1thjVOCk5IP7+CKyJ9prrSzkYSjTkBOSucQwYF+1x4Lho1wPqZuPxb31P+zV5CZx39kr0vw2kpccj6Fmyd6GBB7a/PQGwe/0G25P/AVwOrMWIxkkGa+qemcR+0E669mtgFvgyBK1slKtyCrgOjA3wGcN+F6ZzavmhDPoNO/4JuEnnXn8EuAV8dj7rObX8UAZdYPt733TW3b+QU8sPj6AXsdtkv13oDXAhkJYez6D76Dz7yLPR/sBaOjyC7gVWaCd911naXnE+IbT0KIPuBp6LZGex2+AIcE/0vwD25NTyQ3mhqYkk79N5zhp1fel4vwv7cC40yivluktunt7VjoIb67uNDu1KmcCyrEj0cZsGrjH4ypk4n54fMgNL4lL/OF/Wgh5llcUilDOS1dKzrLILTgeI3cb8mapcag+1eakrcy14VrClkfKOVkDPXNOeqcL9iCUlmEmgaqBuAhV3DdQTqAatxkUikUgk8i/wGz7acXDQG6EjAAAAAElFTkSuQmCC" />
+		<pattern id="pattern_4" width="1.000000" height="1.000000" image-fill-type="stretch" patternContentUnits="objectBoundingBox">
+			<use transform="matrix(0.0333333,0,0,0.0333333,-0.3,-0.3)" xlink:href="#image_4" />
+		</pattern>
+		<filter id="pixso_custom_mask_type_alpha">
+			<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0 " />
+		</filter>
+	</defs>
+	<g id="Маска" mask="url(#mask_4)">
+		<rect id="Прямоугольник 13" width="20.000000" height="20.000000" x="0.000000" y="0.000000" fill="rgb(196,196,196)" />
+	</g>
+</svg>
